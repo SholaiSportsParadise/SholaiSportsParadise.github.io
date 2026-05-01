@@ -1,0 +1,33 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <rect y="574" width="1200" height="326" fill="#2A6155"/>
+  <rect x="144" y="488" width="916" height="206" rx="103" fill="url(#pool)"/>
+  <rect x="210" y="540" width="780" height="106" rx="53" fill="#6EE1EA"/>
+  <rect x="111" y="685" width="980" height="38" rx="19" fill="#E9D6AE"/>
+  <rect x="235" y="391" width="160" height="23" rx="11.5" fill="#F2EEE1"/>
+  <rect x="268" y="346" width="28" height="57" rx="14" fill="#F6B54B"/>
+  <rect x="818" y="391" width="160" height="23" rx="11.5" fill="#F2EEE1"/>
+  <rect x="850" y="346" width="28" height="57" rx="14" fill="#F6B54B"/>
+  <circle cx="595" cy="180" r="57" fill="#FFD46D"/>
+  <path d="M57 356L124 151L191 356H57Z" fill="#27503F"/>
+  <rect x="116" y="356" width="17" height="138" rx="8.5" fill="#346955"/>
+  <path d="M988 350L1050 161L1112 350H988Z" fill="#265140"/>
+  <rect x="1042" y="350" width="16" height="132" rx="8" fill="#346955"/>
+  <circle cx="483" cy="502" r="33" fill="#FFC969"/>
+  <path d="M471 514C473.667 502 481.667 496 495 496C508.333 496 516 502 518 514" stroke="#1C3B36" stroke-width="6" stroke-linecap="round"/>
+  <rect x="457" y="459" width="53" height="48" rx="24" fill="#1A3E37"/>
+  <circle cx="715" cy="516" r="29" fill="#FFC969"/>
+  <path d="M705 527C707.667 518.333 714.667 514 726 514C737.333 514 744 518.333 746 527" stroke="#1C3B36" stroke-width="6" stroke-linecap="round"/>
+  <rect x="690" y="475" width="47" height="45" rx="22.5" fill="#183E37"/>
+  <defs>
+    <linearGradient id="sky" x1="600" y1="0" x2="600" y2="574" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF8F7"/>
+      <stop offset="0.56" stop-color="#9FD7DB"/>
+      <stop offset="1" stop-color="#4F967D"/>
+    </linearGradient>
+    <linearGradient id="pool" x1="602" y1="488" x2="602" y2="694" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDFEFF"/>
+      <stop offset="1" stop-color="#29A7C4"/>
+    </linearGradient>
+  </defs>
+</svg>

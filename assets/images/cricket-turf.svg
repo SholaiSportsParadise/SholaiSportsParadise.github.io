@@ -1,0 +1,31 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <rect y="445" width="1200" height="455" fill="#1E573C"/>
+  <rect x="135" y="331" width="930" height="463" rx="32" fill="#2C774B"/>
+  <rect x="196" y="396" width="807" height="333" rx="18" fill="#348651"/>
+  <rect x="570" y="396" width="60" height="333" fill="#D9C08F"/>
+  <rect x="580" y="430" width="40" height="265" fill="#E8DDB7"/>
+  <path d="M196 471H1003" stroke="#D7EFC1" stroke-width="6" stroke-dasharray="12 12"/>
+  <path d="M196 662H1003" stroke="#D7EFC1" stroke-width="6" stroke-dasharray="12 12"/>
+  <circle cx="332" cy="616" r="26" fill="#F6BA52"/>
+  <path d="M322 626C324 618.667 329.667 615 339 615C348.333 615 353.667 618.667 355 626" stroke="#16352C" stroke-width="5" stroke-linecap="round"/>
+  <rect x="309" y="579" width="43" height="40" rx="20" fill="#15352D"/>
+  <path d="M363 602L435 569" stroke="#E8DDB7" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="827" cy="573" r="24" fill="#F6BA52"/>
+  <path d="M818 582C820 575.333 825.333 572 834 572C842.667 572 847.667 575.333 849 582" stroke="#16352C" stroke-width="5" stroke-linecap="round"/>
+  <rect x="806" y="540" width="40" height="37" rx="18.5" fill="#15352D"/>
+  <path d="M794 622L759 678" stroke="#15352D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M846 624L877 680" stroke="#15352D" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="906" cy="151" r="45" fill="#FFD36D"/>
+  <rect x="150" y="364" width="17" height="274" rx="8.5" fill="#5C726A"/>
+  <rect x="1034" y="364" width="17" height="274" rx="8.5" fill="#5C726A"/>
+  <rect x="116" y="354" width="82" height="16" rx="8" fill="#EEF4E9"/>
+  <rect x="1001" y="354" width="82" height="16" rx="8" fill="#EEF4E9"/>
+  <defs>
+    <linearGradient id="sky" x1="600" y1="0" x2="600" y2="445" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDF7E6"/>
+      <stop offset="0.58" stop-color="#FDBE72"/>
+      <stop offset="1" stop-color="#4B9463"/>
+    </linearGradient>
+  </defs>
+</svg>
