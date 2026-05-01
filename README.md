@@ -30,3 +30,4 @@ Static marketing website for a leisure destination business offering dining, poo
 - The booking form is frontend-only and shows an in-browser confirmation message.
 - The current live visuals use public Unsplash image URLs discovered via web search rather than the original local SVG placeholders.
 - Replace the placeholder contact details with final business information when available.
+# SholaiSportsParadise.github.io
